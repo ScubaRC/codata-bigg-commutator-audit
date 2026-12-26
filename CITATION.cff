@@ -14,8 +14,11 @@ url: "https://github.com/ScubaRC/codata-bigg-commutator-audit"
 doi: "10.5281/zenodo.25665344"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25665842"
+    description: "Zenodo Preprint Publication DOI"
+  - type: doi
     value: "10.5281/zenodo.25665344"
-    description: "Zenodo v1.0.0 Archival Release DOI"
+    description: "Zenodo v1.0.0 Software, CAD & Lean 4 Proof Release DOI"
 license: MIT
 keywords:
   - "Newtonian gravitational constant"

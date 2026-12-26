@@ -12,6 +12,14 @@
       "orcid": "0009-0003-3707-1216"
     }
   ],
+  "related_identifiers": [
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.25665842",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ],
   "keywords": [
     "Newtonian gravitational constant",
     "CODATA 2022",

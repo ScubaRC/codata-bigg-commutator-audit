@@ -1,12 +1,14 @@
 # Out-of-Sample Cross-Validation Forensics of the CODATA 2022 Big-*G* Discrepancy & Lattice-Held `MAGIA-4f-Twin`
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25665344.svg)](https://doi.org/10.5281/zenodo.25665344)
+[![Preprint DOI](https://img.shields.io/badge/Preprint%20DOI-10.5281%2Fzenodo.25665842-blue.svg)](https://doi.org/10.5281/zenodo.25665842)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25665344.svg)](https://doi.org/10.5281/zenodo.25665344)
 [![Verify Statistical Audit & Lean 4 Proofs](https://github.com/ScubaRC/codata-bigg-commutator-audit/actions/workflows/verify.yml/badge.svg)](https://github.com/ScubaRC/codata-bigg-commutator-audit/actions/workflows/verify.yml)
 [![ORCID: 0009-0003-3707-1216](https://img.shields.io/badge/ORCID-0009--0003--3707--1216-A6CE39.svg)](https://orcid.org/0009-0003-3707-1216)
 [![License: MIT / CC-BY-4.0](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--4.0-blue.svg)](LICENSE)
 
 **Author:** Timothy E. Herbin (*Scuba Research Collective — ScubaRC* · [ORCID 0009-0003-3707-1216](https://orcid.org/0009-0003-3707-1216) · `herbin.tim@gmail.com`)  
-**Archival DOI (CERN / Zenodo v1.0.0):** [10.5281/zenodo.25665344](https://doi.org/10.5281/zenodo.25665344)  
+**Preprint Publication DOI (CERN / Zenodo):** [10.5281/zenodo.25665842](https://doi.org/10.5281/zenodo.25665842)  
+**Software & Lean 4 Archive DOI (v1.0.0):** [10.5281/zenodo.25665344](https://doi.org/10.5281/zenodo.25665344)  
 **Release Date:** December 26, 2026
 
 Open reproducible statistical cross-validation code, primary CODATA 2022 data tables, machine-checked **Lean 4** algebraic proofs (`zero sorryAx`), 3D CAD (`.stl`) & MuJoCo physics verification assets, and manuscripts investigating the `550 ppm` discrepancy among precision determinations of Newton's gravitational constant $G$.
@@ -66,9 +68,19 @@ lean lean/GravityTwinWorldTheorems.lean
 ## Citation (BibTeX)
 
 ```bibtex
-@software{herbin_2026_25665344,
+@misc{herbin_2026_preprint_25665842,
   author       = {Herbin, Timothy E.},
   title        = {{Out-of-Sample Cross-Validation Forensics of the CODATA 2022 Big-G Discrepancy and a Lattice-Held 88Sr Quadrupole-Rotor Concept}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25665842},
+  url          = {https://doi.org/10.5281/zenodo.25665842}
+}
+
+@software{herbin_2026_25665344,
+  author       = {Herbin, Timothy E.},
+  title        = {{Out-of-Sample Cross-Validation Forensics of the CODATA 2022 Big-G Discrepancy and a Lattice-Held 88Sr Quadrupole-Rotor Concept (Code, CAD \& Lean 4 Proofs)}},
   month        = dec,
   year         = 2026,
   publisher    = {Zenodo},
