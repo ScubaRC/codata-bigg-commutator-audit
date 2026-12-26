@@ -1,9 +1,10 @@
 # Out-of-Sample Cross-Validation Forensics of the CODATA 2022 Big-*G* Discrepancy & Lattice-Held `MAGIA-4f-Twin`
 
-[![Verify Statistical Audit & Lean 4 Proofs](https://github.com/S-c-u-b-a-S-t-e-v-e/codata-bigg-commutator-audit/actions/workflows/verify.yml/badge.svg)](https://github.com/S-c-u-b-a-S-t-e-v-e/codata-bigg-commutator-audit/actions/workflows/verify.yml)
+[![Verify Statistical Audit & Lean 4 Proofs](https://github.com/ScubaRC/codata-bigg-commutator-audit/actions/workflows/verify.yml/badge.svg)](https://github.com/ScubaRC/codata-bigg-commutator-audit/actions/workflows/verify.yml)
+[![ORCID: 0009-0003-3707-1216](https://img.shields.io/badge/ORCID-0009--0003--3707--1216-A6CE39.svg)](https://orcid.org/0009-0003-3707-1216)
 [![License: MIT / CC-BY-4.0](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--4.0-blue.svg)](LICENSE)
 
-**Author:** Tim Herbin (*Independent Researcher* · `herbin.tim@gmail.com`)  
+**Author:** Timothy E. Herbin (*Scuba Research Collective — ScubaRC* · [ORCID 0009-0003-3707-1216](https://orcid.org/0009-0003-3707-1216) · `herbin.tim@gmail.com`)  
 **Release Date:** December 26, 2026
 
 Open reproducible statistical cross-validation code, primary CODATA 2022 data tables, machine-checked **Lean 4** algebraic proofs (`zero sorryAx`), 3D CAD (`.stl`) & MuJoCo physics verification assets, and manuscripts investigating the `550 ppm` discrepancy among precision determinations of Newton's gravitational constant $G$.
@@ -52,7 +53,7 @@ lean lean/GravityTwinWorldTheorems.lean
 
 ## Methods, AI-Assistance Disclosure & Primary Literature Attribution
 
-- **AI-Assistance & Verification Disclosure:** Analytical synthesis, adversarial referee stress-testing, Python statistical/multipole simulations, 3D CAD/MuJoCo models, and Lean 4 formal proof scripts were co-developed by Tim Herbin using AI-assisted research tooling (Google DeepMind Antigravity) and deterministically verified by `numpy`/`scipy`, MuJoCo, and the Lean 4 proof kernel (`verify.yml` runs automatically on GitHub Actions).
+- **AI-Assistance & Verification Disclosure:** Analytical synthesis, adversarial referee stress-testing, Python statistical/multipole simulations, 3D CAD/MuJoCo models, and Lean 4 formal proof scripts were co-developed by Timothy E. Herbin (Scuba Research Collective, ScubaRC) using AI-assisted research tooling (Google DeepMind Antigravity) and deterministically verified by `numpy`/`scipy`, MuJoCo, and the Lean 4 proof kernel (`verify.yml` runs automatically on GitHub Actions).
 - **arXiv Attribution:** Primary literature references were retrieved in compliance with the [arXiv API Terms of Use](https://info.arxiv.org/help/api/index.html) (please check individual paper licenses for reuse restrictions):
   - CODATA 2022: https://arxiv.org/abs/2409.03787v1 · NIST Dark Uncertainty: https://arxiv.org/abs/1905.09551v1 · Schlamminger et al.: https://arxiv.org/abs/1505.01774v2
   - Rosi et al. `LENS-14`: https://arxiv.org/abs/1412.7954v1 · DeSalvo SOC: https://arxiv.org/abs/1409.7216v3 · Klein Low-Accel Test: https://arxiv.org/abs/1610.09181v1

@@ -1,0 +1,25 @@
+{
+  "title": "Out-of-Sample Cross-Validation Forensics of the CODATA 2022 Big-G Discrepancy and a Lattice-Held 88Sr Quadrupole-Rotor Concept",
+  "upload_type": "software",
+  "description": "Reproducible Generalized Least Squares (GLS), 10,000-trial Cholesky-whitened permutation, Leave-One-Experiment-Out (LOOCV), and Leave-One-Institute-Out (LOIO) cross-validation audit of the 16 CODATA 2022 Table XXX determinations of Newton's gravitational constant G, paired with UCI-14 and HUST-18 sub-dataset materials forensics, 3D CAD (.stl) and MuJoCo multipole physics verification of a lattice-held 88Sr two-ring C4 harmonic-rotor concept (MAGIA-4f-Twin + Smooth-Annulus Null Twin), and machine-checked Lean 4.34.1 algebraic theorems (0 sorryAx).",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-26",
+  "creators": [
+    {
+      "name": "Herbin, Timothy E.",
+      "affiliation": "Scuba Research Collective (ScubaRC)",
+      "orcid": "0009-0003-3707-1216"
+    }
+  ],
+  "keywords": [
+    "Newtonian gravitational constant",
+    "CODATA 2022",
+    "cross-validation",
+    "metrology",
+    "torsion balance",
+    "atom interferometry",
+    "Lean 4",
+    "formal verification"
+  ]
+}
