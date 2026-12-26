@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, statistical audit, or formalization, please cite it as below."
+authors:
+  - family-names: "Herbin"
+    given-names: "Tim"
+    email: "herbin.tim@gmail.com"
+    affiliation: "Independent Researcher"
+title: "Out-of-Sample Cross-Validation Forensics of the CODATA 2022 Big-G Discrepancy and a Lattice-Held 88Sr Quadrupole-Rotor Concept"
+version: 1.0.0
+date-released: 2026-12-26
+url: "https://github.com/S-c-u-b-a-S-t-e-v-e/codata-bigg-commutator-audit"
+license: MIT
+keywords:
+  - "Newtonian gravitational constant"
+  - "CODATA 2022"
+  - "cross-validation"
+  - "torsion balance anelasticity"
+  - "atom interferometry"
+  - "Lean 4 formal verification"

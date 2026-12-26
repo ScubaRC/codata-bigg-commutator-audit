@@ -1,0 +1,47 @@
+name: Verify Statistical Audit & Lean 4 Proofs
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify-reproducibility-and-proofs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+
+      - name: Run CODATA 2022 GLS, Whitened Permutations, LOOCV & LOIO Audit
+        run: uv run src/audit_codata2022_bigg.py
+
+      - name: Run 3D C4 Harmonic Rotor & Lattice-Held 88Sr Simulator
+        run: uv run src/simulate_magia_4f_twin.py
+
+      - name: Install Lean 4 via elan
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+          $HOME/.elan/bin/elan toolchain install leanprover/lean4:v4.34.1 || $HOME/.elan/bin/elan toolchain install stable
+          $HOME/.elan/bin/elan default leanprover/lean4:v4.34.1 || $HOME/.elan/bin/elan default stable
+
+      - name: Kernel-check Lean 4 theorems and forbid sorryAx
+        run: |
+          lean --version
+          OUT1=$(lean lean/BigGCommutatorTheorems.lean 2>&1)
+          echo "$OUT1"
+          if echo "$OUT1" | grep -q "sorryAx"; then
+            echo "ERROR: sorryAx detected in BigGCommutatorTheorems.lean!"
+            exit 1
+          fi
+          OUT2=$(lean lean/GravityTwinWorldTheorems.lean 2>&1)
+          echo "$OUT2"
+          if echo "$OUT2" | grep -q "sorryAx"; then
+            echo "ERROR: sorryAx detected in GravityTwinWorldTheorems.lean!"
+            exit 1
+          fi

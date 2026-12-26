@@ -1,0 +1,46 @@
+{
+  "dataset": "CODATA 2022 Table XXX Newtonian Constant of Gravitation G",
+  "units": "10^-11 m^3 kg^-1 s^-2",
+  "primary_sources": [
+    "https://arxiv.org/abs/2409.03787v1",
+    "https://arxiv.org/abs/1905.09551v1",
+    "https://arxiv.org/abs/1505.01774v2",
+    "https://arxiv.org/abs/1412.7954v1",
+    "https://arxiv.org/abs/1409.7216v3",
+    "https://arxiv.org/abs/1610.09181v1"
+  ],
+  "correlations": [
+    {"id_a": "NIST-82", "id_b": "LANL-97", "rho": 0.351},
+    {"id_a": "HUST-05", "id_b": "HUST-09", "rho": 0.134},
+    {"id_a": "HUST-09", "id_b": "HUSTT-18", "rho": 0.068}
+  ],
+  "experiments": [
+    {"id": "NIST-82",  "institute": "NIST_LANL", "g": 6.672480, "u": 0.000430, "year": 1980.72, "sep_m": 0.140, "a_rel": 7.1e-8, "lat": 39.13, "signed_freq_proxy": -1.4, "comm_class": "C1_DynamicTwist_TOS"},
+    {"id": "TR&D-96",  "institute": "TRD",       "g": 6.672900, "u": 0.000500, "year": 1990.44, "sep_m": 0.120, "a_rel": 4.0e-8, "lat": 55.75, "signed_freq_proxy": -1.4, "comm_class": "C1_DynamicTwist_TOS"},
+    {"id": "LANL-97",  "institute": "NIST_LANL", "g": 6.673980, "u": 0.000700, "year": 1996.20, "sep_m": 0.140, "a_rel": 7.1e-8, "lat": 35.88, "signed_freq_proxy": -1.4, "comm_class": "C1_DynamicTwist_TOS"},
+    {"id": "UWash-00", "institute": "UWash",     "g": 6.674255, "u": 0.000092, "year": 2000.24, "sep_m": 0.168, "a_rel": 7.8e-8, "lat": 47.66, "signed_freq_proxy":  0.0, "comm_class": "C0_ZeroCommutator"},
+    {"id": "BIPM-01",  "institute": "BIPM",      "g": 6.675590, "u": 0.000270, "year": 2000.84, "sep_m": 0.210, "a_rel": 1.4e-7, "lat": 48.83, "signed_freq_proxy":  5.8, "comm_class": "C2_1kHzBridge_Strip"},
+    {"id": "UWup-02",  "institute": "UWup",      "g": 6.674220, "u": 0.000980, "year": 2001.18, "sep_m": 0.720, "a_rel": 1.5e-7, "lat": 51.25, "signed_freq_proxy":  0.0, "comm_class": "C0_ZeroCommutator"},
+    {"id": "MSL-03",   "institute": "MSL",       "g": 6.673870, "u": 0.000270, "year": 2002.53, "sep_m": 0.180, "a_rel": 1.1e-7, "lat": -41.2, "signed_freq_proxy":  0.0, "comm_class": "C0_ZeroCommutator"},
+    {"id": "HUST-05",  "institute": "HUST",      "g": 6.672220, "u": 0.000870, "year": 1997.69, "sep_m": 0.130, "a_rel": 4.9e-8, "lat": 30.52, "signed_freq_proxy": -1.5, "comm_class": "C1_DynamicTwist_TOS"},
+    {"id": "UZur-06",  "institute": "UZur",      "g": 6.674250, "u": 0.000120, "year": 2001.64, "sep_m": 0.750, "a_rel": 7.8e-7, "lat": 47.54, "signed_freq_proxy":  0.0, "comm_class": "C0_ZeroCommutator"},
+    {"id": "HUST-09",  "institute": "HUST",      "g": 6.673490, "u": 0.000180, "year": 2007.95, "sep_m": 0.157, "a_rel": 4.2e-9, "lat": 30.52, "signed_freq_proxy": -1.4, "comm_class": "C1_DynamicTwist_TOS"},
+    {"id": "BIPM-14",  "institute": "BIPM",      "g": 6.675540, "u": 0.000160, "year": 2007.82, "sep_m": 0.213, "a_rel": 1.4e-7, "lat": 48.83, "signed_freq_proxy":  5.8, "comm_class": "C2_1kHzBridge_Strip"},
+    {"id": "LENS-14",  "institute": "LENS",      "g": 6.671910, "u": 0.000990, "year": 2013.52, "sep_m": 0.220, "a_rel": 7.1e-7, "lat": 43.82, "signed_freq_proxy":  0.0, "comm_class": "C0_ZeroCommutator"},
+    {"id": "UCI-14",   "institute": "UCI",       "g": 6.674350, "u": 0.000130, "year": 2003.00, "sep_m": 0.230, "a_rel": 1.5e-8, "lat": 46.35, "signed_freq_proxy":  0.0, "comm_class": "C0_ZeroCommutator"},
+    {"id": "HUSTT-18", "institute": "HUST",      "g": 6.674184, "u": 0.000078, "year": 2016.90, "sep_m": 0.160, "a_rel": 4.4e-8, "lat": 30.52, "signed_freq_proxy": -1.3, "comm_class": "C1_DynamicTwist_TOS"},
+    {"id": "HUSTA-18", "institute": "HUST",      "g": 6.674484, "u": 0.000077, "year": 2017.30, "sep_m": 0.175, "a_rel": 7.4e-8, "lat": 30.52, "signed_freq_proxy":  0.0, "comm_class": "C0_ZeroCommutator"},
+    {"id": "JILA-18",  "institute": "JILA",      "g": 6.672600, "u": 0.000250, "year": 2004.41, "sep_m": 0.340, "a_rel": 2.8e-7, "lat": 40.01, "signed_freq_proxy": -2.2, "comm_class": "C3_WireStretch_Pendulum"}
+  ],
+  "uci14_cryogenic_subfibers": [
+    {"id": "UCI-14a", "fiber": "As-drawn CuBe (20 um)", "Q": 82000,  "g": 6.67435, "u": 0.00010},
+    {"id": "UCI-14b", "fiber": "Heat-treated CuBe",     "Q": 120000, "g": 6.67408, "u": 0.00015},
+    {"id": "UCI-14c", "fiber": "As-drawn Al5056",       "Q": 164000, "g": 6.67455, "u": 0.00013}
+  ],
+  "hust18_subruns": [
+    {"id": "HUST-TOS-18", "mode": "Dynamic Twist (50 nm Bi/Au-coated 25 um SiO2)", "g": 6.674184, "u": 0.000078},
+    {"id": "HUST-AAF-I",  "mode": "AAF Rate 1 (baseline prehanger)",               "g": 6.674534, "u": 0.000083},
+    {"id": "HUST-AAF-II", "mode": "AAF Rate 2 (modified turntable rate)",          "g": 6.674375, "u": 0.000082},
+    {"id": "HUST-AAF-III","mode": "AAF Rate 3 (modified prehanger + Mu shield)",   "g": 6.674535, "u": 0.000075}
+  ]
+}

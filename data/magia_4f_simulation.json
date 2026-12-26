@@ -1,0 +1,99 @@
+{
+  "geometry_verification": {
+    "rings": "2 axial rings x 4 spheres/ring = 8 spheres total (C4 symmetry -> pure 4f_rot = 2.000 Hz)",
+    "chord_mm": 289.91,
+    "adjacent_sphere_clearance_mm": 119.91,
+    "uhv_to_sphere_radial_clearance_mm": 15.0,
+    "interferometer_mode": "813.4 nm Magic-Lattice-Held Wannier-Stark / Resonant Echo (Delta z_arm = 15 mm, 0 mm free-fall drop)"
+  },
+  "rotors": [
+    {
+      "rotor": "Rotor_A_Monocrystal_28Si",
+      "sphere_mass_kg": 5.991,
+      "total_8sphere_mass_kg": 47.93,
+      "within_ring_4sphere_chord_mm": 289.91,
+      "sphere_to_sphere_clearance_mm": 119.91,
+      "harmonic_4f_amp_nm_s2": 2.317,
+      "lattice_hold_15mm_1s_phase_rad": 0.03062,
+      "performance_tiers": [
+        {
+          "tier": "NearTerm_6dB_C0p65_Thold1s",
+          "T_hold_s": 1.0,
+          "realized_squeezing_dB": 6.0,
+          "contrast": 0.65,
+          "integration_hours": 96.0,
+          "phase_4f_rad": 0.03062,
+          "stat_ppm": 101.36,
+          "sys_ppm": 2.8,
+          "total_ppm": 101.4
+        },
+        {
+          "tier": "NearTerm_6dB_C0p65_Thold4s",
+          "T_hold_s": 4.0,
+          "realized_squeezing_dB": 6.0,
+          "contrast": 0.65,
+          "integration_hours": 96.0,
+          "phase_4f_rad": 0.12249,
+          "stat_ppm": 44.92,
+          "sys_ppm": 2.8,
+          "total_ppm": 45.01
+        },
+        {
+          "tier": "Asymptotic_18dB_C0p92_Thold4s",
+          "T_hold_s": 4.0,
+          "realized_squeezing_dB": 18.0,
+          "contrast": 0.92,
+          "integration_hours": 96.0,
+          "phase_4f_rad": 0.12249,
+          "stat_ppm": 7.97,
+          "sys_ppm": 1.15,
+          "total_ppm": 8.06
+        }
+      ]
+    },
+    {
+      "rotor": "Rotor_B_VacuumDegassed_Au",
+      "sphere_mass_kg": 49.648,
+      "total_8sphere_mass_kg": 397.18,
+      "within_ring_4sphere_chord_mm": 289.91,
+      "sphere_to_sphere_clearance_mm": 119.91,
+      "harmonic_4f_amp_nm_s2": 19.198,
+      "lattice_hold_15mm_1s_phase_rad": 0.25376,
+      "performance_tiers": [
+        {
+          "tier": "NearTerm_6dB_C0p65_Thold1s",
+          "T_hold_s": 1.0,
+          "realized_squeezing_dB": 6.0,
+          "contrast": 0.65,
+          "integration_hours": 96.0,
+          "phase_4f_rad": 0.25376,
+          "stat_ppm": 12.23,
+          "sys_ppm": 3.15,
+          "total_ppm": 12.63
+        },
+        {
+          "tier": "NearTerm_6dB_C0p65_Thold4s",
+          "T_hold_s": 4.0,
+          "realized_squeezing_dB": 6.0,
+          "contrast": 0.65,
+          "integration_hours": 96.0,
+          "phase_4f_rad": 1.01502,
+          "stat_ppm": 5.42,
+          "sys_ppm": 3.15,
+          "total_ppm": 6.27
+        },
+        {
+          "tier": "Asymptotic_18dB_C0p92_Thold4s",
+          "T_hold_s": 4.0,
+          "realized_squeezing_dB": 18.0,
+          "contrast": 0.92,
+          "integration_hours": 96.0,
+          "phase_4f_rad": 1.01502,
+          "stat_ppm": 0.96,
+          "sys_ppm": 1.85,
+          "total_ppm": 2.09
+        }
+      ]
+    }
+  ]
+}

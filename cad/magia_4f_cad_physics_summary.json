@@ -1,0 +1,70 @@
+{
+  "clearance_budget_mm": {
+    "sr88_atom_cloud_radius_mm": 85.0,
+    "bragg_beam_clear_aperture_mm": 96.0,
+    "uhv_tube_outer_radius_mm": 105.0,
+    "rotor_platter_inner_bore_radius_mm": 114.0,
+    "sphere_inner_equator_radius_mm": 120.0,
+    "minimum_radial_clearance_mm": 9.0,
+    "sphere_to_uhv_clearance_mm": 15.0,
+    "collision_free_360_deg": true
+  },
+  "cad_exports": {
+    "quadrupole_stl_mm_bounds": [
+      [
+        -310.0,
+        -310.0,
+        0.0
+      ],
+      [
+        310.0,
+        310.0,
+        764.0
+      ]
+    ],
+    "null_twin_stl_mm_bounds": [
+      [
+        -310.0,
+        -310.0,
+        0.0
+      ],
+      [
+        310.0,
+        310.0,
+        764.0
+      ]
+    ]
+  },
+  "quadrupole_mujoco_rollout": {
+    "total_mass_kg": 151.928,
+    "rotor_body_mass_kg": 66.328,
+    "rotor_Izz_kg_m2": 3.199,
+    "peak_to_peak_nm_s2": 4.63544,
+    "harmonics_nm_s2": {
+      "1f_0.5Hz": 1.995932757225581e-16,
+      "2f_1.0Hz": 1.2152150486945651e-15,
+      "3f_1.5Hz": 2.9564469942565877e-16,
+      "4f_2.0Hz": 2.316607748113042,
+      "5f_2.5Hz": 8.709584642567778e-16,
+      "6f_3.0Hz": 5.382280612526497e-16,
+      "7f_3.5Hz": 3.680318157801683e-16,
+      "8f_4.0Hz": 0.053787936622366576
+    }
+  },
+  "null_twin_mujoco_rollout": {
+    "total_mass_kg": 151.928,
+    "rotor_body_mass_kg": 66.328,
+    "rotor_Izz_kg_m2": 3.0381,
+    "peak_to_peak_nm_s2": 0.0,
+    "harmonics_nm_s2": {
+      "1f_0.5Hz": 9.60443940704767e-16,
+      "2f_1.0Hz": 7.216899294146531e-16,
+      "3f_1.5Hz": 5.251408631671431e-16,
+      "4f_2.0Hz": 2.6467569821250433e-16,
+      "5f_2.5Hz": 5.284349274539645e-16,
+      "6f_3.0Hz": 2.423128543775838e-16,
+      "7f_3.5Hz": 1.4475838132829583e-16,
+      "8f_4.0Hz": 3.164854129620445e-16
+    }
+  }
+}
