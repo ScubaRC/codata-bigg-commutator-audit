@@ -1,10 +1,12 @@
 # Out-of-Sample Cross-Validation Forensics of the CODATA 2022 Big-*G* Discrepancy & Lattice-Held `MAGIA-4f-Twin`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25665344.svg)](https://doi.org/10.5281/zenodo.25665344)
 [![Verify Statistical Audit & Lean 4 Proofs](https://github.com/ScubaRC/codata-bigg-commutator-audit/actions/workflows/verify.yml/badge.svg)](https://github.com/ScubaRC/codata-bigg-commutator-audit/actions/workflows/verify.yml)
 [![ORCID: 0009-0003-3707-1216](https://img.shields.io/badge/ORCID-0009--0003--3707--1216-A6CE39.svg)](https://orcid.org/0009-0003-3707-1216)
 [![License: MIT / CC-BY-4.0](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--4.0-blue.svg)](LICENSE)
 
 **Author:** Timothy E. Herbin (*Scuba Research Collective — ScubaRC* · [ORCID 0009-0003-3707-1216](https://orcid.org/0009-0003-3707-1216) · `herbin.tim@gmail.com`)  
+**Archival DOI (CERN / Zenodo v1.0.0):** [10.5281/zenodo.25665344](https://doi.org/10.5281/zenodo.25665344)  
 **Release Date:** December 26, 2026
 
 Open reproducible statistical cross-validation code, primary CODATA 2022 data tables, machine-checked **Lean 4** algebraic proofs (`zero sorryAx`), 3D CAD (`.stl`) & MuJoCo physics verification assets, and manuscripts investigating the `550 ppm` discrepancy among precision determinations of Newton's gravitational constant $G$.
@@ -58,3 +60,20 @@ lean lean/GravityTwinWorldTheorems.lean
   - CODATA 2022: https://arxiv.org/abs/2409.03787v1 · NIST Dark Uncertainty: https://arxiv.org/abs/1905.09551v1 · Schlamminger et al.: https://arxiv.org/abs/1505.01774v2
   - Rosi et al. `LENS-14`: https://arxiv.org/abs/1412.7954v1 · DeSalvo SOC: https://arxiv.org/abs/1409.7216v3 · Klein Low-Accel Test: https://arxiv.org/abs/1610.09181v1
   - Extended Preprint Corpus: https://arxiv.org/abs/2410.09208v4 · https://arxiv.org/abs/2009.09546v2 · https://arxiv.org/abs/1401.0946v1 · https://arxiv.org/abs/1906.08808v2 · https://arxiv.org/abs/2511.16710v2 · https://arxiv.org/abs/hep-th/0703027v1 · https://arxiv.org/abs/1309.6562v2 · https://arxiv.org/abs/hep-th/9803132v2
+
+---
+
+## Citation (BibTeX)
+
+```bibtex
+@software{herbin_2026_25665344,
+  author       = {Herbin, Timothy E.},
+  title        = {{Out-of-Sample Cross-Validation Forensics of the CODATA 2022 Big-G Discrepancy and a Lattice-Held 88Sr Quadrupole-Rotor Concept}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25665344},
+  url          = {https://doi.org/10.5281/zenodo.25665344}
+}
+```
