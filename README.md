@@ -11,7 +11,21 @@
 **Software & Lean 4 Archive DOI (v1.0.0):** [10.5281/zenodo.25665344](https://doi.org/10.5281/zenodo.25665344)  
 **Release Date:** December 26, 2026
 
-Open reproducible statistical cross-validation code, primary CODATA 2022 data tables, machine-checked **Lean 4** algebraic proofs (`zero sorryAx`), 3D CAD (`.stl`) & MuJoCo physics verification assets, and manuscripts investigating the `550 ppm` discrepancy among precision determinations of Newton's gravitational constant $G$.
+Open reproducible statistical cross-validation code, primary CODATA 2022 data tables, machine-checked **Lean 4** algebraic proofs (`0 sorryAx`), 3D CAD (`.stl`) & MuJoCo physics verification assets, and manuscripts investigating the `550 ppm` discrepancy among precision determinations of Newton's gravitational constant $G$ (**Gate 1** of the **ScubaRC 4-Gate Gravity Program**).
+
+![MAGIA-4f Engineering & Physics Master Sheet](cad/magia_4f_engineering_and_physics_sheet.png)
+
+---
+
+## ScubaRC 4-Gate Gravitational Elimination Program
+
+| Program Component | Physical Scale | Primary Result | Lean 4 | Repository & Zenodo DOI |
+| :--- | :--- | :--- | :--- | :--- |
+| **Gate 1 (This Repo)** | `6–15 cm`, $g_\oplus$ | Exotic $G(d,a,t)$ fails `LOOCV`/`LOIO`; $^{88}\mathrm{Sr}$ `MAGIA-4f` (`2.12–6.63 ppm`) | 13 decls | [`10.5281/zenodo.25665842`](https://doi.org/10.5281/zenodo.25665842) / [`25665344`](https://doi.org/10.5281/zenodo.25665344) |
+| **Gate 2: Sub-50 μm Chip** | `4.55–38.6 μm`, $g_\oplus$ | Cryogenic Iso-Casimir Bilayer (`ICBT v2`): $\|\alpha\|=1$ to `4.55 μm`, Ghost-Free $\ell_c \ge 5.55\,\mu\mathrm{m}$ | 12 thms | [`ScubaRC/iso-casimir-sub50um-twin`](https://github.com/ScubaRC/iso-casimir-sub50um-twin) · [`10.5281/zenodo.25672652`](https://doi.org/10.5281/zenodo.25672652) |
+| **Gate 3: Planetary $G(t)$** | `0.2–10 mHz`, $R_\oplus$ | `1,575` station-days EarthScope: $\|\delta G/G_0\| \le 2.75\times 10^{-17}$ (`20.2×` vs *PRL* **116**, 031102) | 6 thms | [`ScubaRC/planetary-am-carrier-gravimetry`](https://github.com/ScubaRC/planetary-am-carrier-gravimetry) · [`10.5281/zenodo.25672654`](https://doi.org/10.5281/zenodo.25672654) |
+| **Gate 4: Saddle & SPARC** | `0.25 m` Saddle → `149` Galaxies | Zero-param $a_0 = cH_0/2\pi$ (`0.1327 dex`; `0.1513` HI gas); `258,809 km` 3D AQUAL/QUMOND PDE (`SNR > 11,500`) | 8 thms | [`ScubaRC/cislunar-saddle-sparc-forensics`](https://github.com/ScubaRC/cislunar-saddle-sparc-forensics) · [`10.5281/zenodo.25677665`](https://doi.org/10.5281/zenodo.25677665) |
+| **Two-Boundary Synthesis** | `10⁻⁶ m` → `10²¹ m` | Ghost-Free $e^{-\ell_c^2\Box}$ UV softening ($\ell_c = 18.05\text{--}18.79\,\mu\mathrm{m}$, `8.6σ–133σ` in `ICBT v2`) + `<10⁻²²` UV–IR decoupling | 8 thms | [`ScubaRC/two-boundary-gravity-synthesis`](https://github.com/ScubaRC/two-boundary-gravity-synthesis) |
 
 ---
 
