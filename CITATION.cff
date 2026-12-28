@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this software, statistical audit, or formalization, please cite it as below."
+message: "If you use this software or statistical analysis, please cite it using the metadata below."
 authors:
   - family-names: "Herbin"
     given-names: "Timothy E."
     email: "herbin.tim@gmail.com"
     affiliation: "Scuba Research Collective (ScubaRC)"
     orcid: "https://orcid.org/0009-0003-3707-1216"
-title: "Out-of-Sample Cross-Validation Forensics of the CODATA 2022 Big-G Discrepancy and a Lattice-Held 88Sr Quadrupole-Rotor Concept"
+title: "Out-of-Sample Cross-Validation of the CODATA 2022 Newtonian Constant Determinations and a Lattice-Held 88Sr Quadrupole-Rotor Design Study"
 version: "1.0.0"
 date-released: "2026-12-26"
 repository-code: "https://github.com/ScubaRC/codata-bigg-commutator-audit"
@@ -18,12 +18,11 @@ identifiers:
     description: "Zenodo Preprint Publication DOI"
   - type: doi
     value: "10.5281/zenodo.25665344"
-    description: "Zenodo v1.0.0 Software, CAD & Lean 4 Proof Release DOI"
+    description: "Zenodo v1.0.0 Software & CAD Archive DOI"
 license: MIT
 keywords:
   - "Newtonian gravitational constant"
   - "CODATA 2022"
   - "cross-validation"
   - "torsion balance anelasticity"
-  - "atom interferometry"
-  - "Lean 4 formal verification"
+  - "optical lattice atom interferometry"

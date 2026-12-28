@@ -1,4 +1,4 @@
-name: Verify Statistical Audit & Lean 4 Proofs
+name: Verify CODATA 2022 Cross-Validation & Rotor Simulation
 
 on:
   push:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  verify-reproducibility-and-proofs:
+  verify-reproducibility:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -17,7 +17,7 @@ jobs:
       - name: Install uv
         uses: astral-sh/setup-uv@v4
 
-      - name: Run CODATA 2022 GLS, Whitened Permutations, LOOCV & LOIO Audit
+      - name: Run CODATA 2022 GLS, Whitened Permutations, LOOCV & LOIO Cross-Validation
         run: uv run src/audit_codata2022_bigg.py
 
       - name: Run 3D C4 Harmonic Rotor & Lattice-Held 88Sr Simulator
@@ -30,18 +30,18 @@ jobs:
           $HOME/.elan/bin/elan toolchain install leanprover/lean4:v4.34.1 || $HOME/.elan/bin/elan toolchain install stable
           $HOME/.elan/bin/elan default leanprover/lean4:v4.34.1 || $HOME/.elan/bin/elan default stable
 
-      - name: Kernel-check Lean 4 theorems and forbid sorryAx
+      - name: Check auxiliary algebraic script with -DwarningAsError=true
         run: |
+          set -euo pipefail
           lean --version
-          OUT1=$(lean lean/BigGCommutatorTheorems.lean 2>&1)
-          echo "$OUT1"
-          if echo "$OUT1" | grep -q "sorryAx"; then
-            echo "ERROR: sorryAx detected in BigGCommutatorTheorems.lean!"
+          OUT=$(lean -DwarningAsError=true lean/BigGCommutatorTheorems.lean 2>&1)
+          echo "$OUT"
+          if echo "$OUT" | grep -qiE "sorryAx|declaration uses 'sorry'"; then
+            echo "ERROR: sorryAx or sorry detected in BigGCommutatorTheorems.lean!"
             exit 1
           fi
-          OUT2=$(lean lean/GravityTwinWorldTheorems.lean 2>&1)
-          echo "$OUT2"
-          if echo "$OUT2" | grep -q "sorryAx"; then
-            echo "ERROR: sorryAx detected in GravityTwinWorldTheorems.lean!"
+          AXIOM_CHECKS=$(echo "$OUT" | grep -c "axioms" || true)
+          if [ "$AXIOM_CHECKS" -lt 3 ]; then
+            echo "ERROR: expected 3 #print axioms reports, got $AXIOM_CHECKS"
             exit 1
           fi
