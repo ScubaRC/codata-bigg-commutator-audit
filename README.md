@@ -15,6 +15,11 @@ Reproducible statistical cross-validation scripts, primary CODATA 2022 Table XXX
 
 ![MAGIA-4f Quadrupole Rotor Design & Multipole Sheet](cad/magia_4f_engineering_and_physics_sheet.png)
 
+## Post-v1.0.0 Provenance & Errata Notice
+
+> [!IMPORTANT]
+> **Historical Archive vs. Current `main` Clarifications:** The tagged `v1.0.0` release ([`a18f1fa9`](https://github.com/ScubaRC/codata-bigg-commutator-audit/releases/tag/v1.0.0), archived at Zenodo Software DOI [`10.5281/zenodo.25665344`](https://doi.org/10.5281/zenodo.25665344) and Preprint DOI [`10.5281/zenodo.25665842`](https://doi.org/10.5281/zenodo.25665842)) and `main` commit `805d847b` are preserved unaltered at their historical bytes. Relative to `v1.0.0`: (1) the preliminary 7-page multi-track synthesis PDF listed in the `v1.0.0` release notes was retired in `805d847b` in favor of the focused 3-page statistical cross-validation and $^{88}\mathrm{Sr}$ rotor design study ([`paper/BigG_Calibration_Commutator_Metrologia.pdf`](paper/BigG_Calibration_Commutator_Metrologia.pdf)); (2) all $^{88}\mathrm{Sr}$ lattice-held quadrupole-rotor uncertainty figures (`6.63 ppm` near-term, `2.12 ppm` asymptotic) are analytical/numerical design projections (unbuilt hardware; `15 mm` lattice arm split combined with spin/momentum squeezing remains experimentally untested); and (3) CI ([`.github/workflows/verify.yml`](.github/workflows/verify.yml)) strictly pins `Lean 4.34.1` (`0` `stable` fallbacks) with `leanchecker --fresh` and compiled environment auditing over all `3` algebraic theorems in [`lean/BigGCommutatorTheorems.lean`](lean/BigGCommutatorTheorems.lean).
+
 ---
 
 ## Repository Layout
