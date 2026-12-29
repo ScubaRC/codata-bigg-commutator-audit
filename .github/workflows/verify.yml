@@ -23,25 +23,23 @@ jobs:
       - name: Run 3D C4 Harmonic Rotor & Lattice-Held 88Sr Simulator
         run: uv run src/simulate_magia_4f_twin.py
 
-      - name: Install Lean 4 via elan
-        run: |
-          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
-          echo "$HOME/.elan/bin" >> $GITHUB_PATH
-          $HOME/.elan/bin/elan toolchain install leanprover/lean4:v4.34.1 || $HOME/.elan/bin/elan toolchain install stable
-          $HOME/.elan/bin/elan default leanprover/lean4:v4.34.1 || $HOME/.elan/bin/elan default stable
-
-      - name: Check auxiliary algebraic script with -DwarningAsError=true
+      - name: Install Pinned Lean v4.34.1 via elan (Strict Pin, Zero Fallback)
         run: |
           set -euo pipefail
-          lean --version
-          OUT=$(lean -DwarningAsError=true lean/BigGCommutatorTheorems.lean 2>&1)
-          echo "$OUT"
-          if echo "$OUT" | grep -qiE "sorryAx|declaration uses 'sorry'"; then
-            echo "ERROR: sorryAx or sorry detected in BigGCommutatorTheorems.lean!"
-            exit 1
-          fi
-          AXIOM_CHECKS=$(echo "$OUT" | grep -c "axioms" || true)
-          if [ "$AXIOM_CHECKS" -lt 3 ]; then
-            echo "ERROR: expected 3 #print axioms reports, got $AXIOM_CHECKS"
-            exit 1
-          fi
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install leanprover/lean4:v4.34.1
+          "$HOME/.elan/bin/elan" default leanprover/lean4:v4.34.1
+          VER=$("$HOME/.elan/bin/lean" --version)
+          echo "$VER"
+          echo "$VER" | grep -q "Lean (version 4.34.1,"
+
+      - name: Compile Pinned Lean Module, Run leanchecker --fresh & Execute Environment Axiom Auditor
+        run: |
+          set -euo pipefail
+          VER=$(lean --version)
+          echo "$VER"
+          echo "$VER" | grep -q "Lean (version 4.34.1,"
+          lean -DwarningAsError=true -o lean/BigGCommutatorTheorems.olean lean/BigGCommutatorTheorems.lean
+          LEAN_PATH=lean "$(elan which leanchecker)" --fresh BigGCommutatorTheorems
+          LEAN_PATH=lean lean --run lean/VerifyModuleAxioms.lean

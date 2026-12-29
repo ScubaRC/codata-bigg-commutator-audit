@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Timothy E. Herbin / Scuba Research Collective (ScubaRC)
 /-!
 # Auxiliary Discrete Algebraic Check: Two-Branch Systematic Offset & Cylindrical `r⁴` Skin Fraction
 Checked in **Lean 4.34.1** with `-DwarningAsError=true` and `#print axioms` on every declaration.
